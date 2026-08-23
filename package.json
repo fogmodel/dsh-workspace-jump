@@ -41,6 +41,9 @@
   ],
   "license": "MIT",
   "author": "fogmodel",
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fogmodel/dsh-workspace-jump.git"
