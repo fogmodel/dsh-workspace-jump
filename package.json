@@ -1,6 +1,6 @@
 {
   "name": "dsh-workspace-jump",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH web plugin: open an input dialog to create/switch to a workspace by path.",
   "type": "module",
   "main": "lib/index.js",

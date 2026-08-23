@@ -34,7 +34,7 @@ dsh plugin --profile web add github:fogmodel/dsh-workspace-jump
 dsh plugin --profile web add /path/to/dsh-workspace-jump
 ```
 
-安装后重启 DSH，或硬刷新浏览器（Ctrl/Cmd + Shift + R）。
+安装后请重启 DSH，然后刷新浏览器。
 
 ## 使用
 

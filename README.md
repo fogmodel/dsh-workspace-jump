@@ -33,7 +33,7 @@ For local development:
 dsh plugin --profile web add /path/to/dsh-workspace-jump
 ```
 
-After installation, restart DSH or hard-refresh the browser (Ctrl/Cmd + Shift + R).
+After installation, restart DSH, then refresh the browser.
 
 ## Usage
 
